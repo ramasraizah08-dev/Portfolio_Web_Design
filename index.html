@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 80px;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff;
+      color: #7a9f79;
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between; /* logo left, links right */
+  align-items: center;
+  background-color: #fff;
+  padding: 15px 30px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px; /* space between links */
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #0077ff;
+}
+
+    /* Home Section */
+    .home {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      text-align: center;
+      padding: 50px;
+      background: linear-gradient(to right, #eef6ff, #ffffff);
+    }
+
+    .home h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+      color: #7a9f79;
+    }
+
+    .home p {
+      font-size: 20px;
+      max-width: 700px;
+      color:black;
+    }
+
+    .home a{
+        display: inline-block;
+        padding: 12px 24px;
+        background: #000000;
+        color: white;
+        border-radius: 30px;
+        transition:background 0.3s ease;
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+    .home a:hover{
+        background: #0077ff;  
+    }
+
+    /* About Section */
+    .about-me {
+      max-width: 800px;
+      margin: 80px auto;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .about-me h2 {
+      font-size: 28px;
+      margin-bottom: 15px;
+      color: #7a9f79;
+    }
+
+    .about-me p {
+      font-size: 18px;
+      line-height: 1.6;
+      color: #444;
+    }
+
+    button {
+      background: #3498db;
+      color: white;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 6px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s;
+      margin-top: 15px;
+    }
+
+    button:hover {
+      background: #217dbb;
+    }
+
+    /* Gallery */
+    .gallery-title {
+      text-align: center;
+      margin: 30px 0;
+      font-size: 32px;
+      font-weight: bold;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      padding: 20px 50px;
+      justify-content: center;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    }
+
+    /* Spacing fix for nav overlap */
+    section {
+      padding-top: 80px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <h1>Raisingsun</h1>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#about-me">About</a>
+    </div>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home" class="home">
+    <h2>Hello, I'm Raizah</h2>
+    <p>
+      I am a student passionate about technology, creativity, and learning.  
+      This website is a place where I showcase my journey as a student and share some of my favorite moments through photography.
+    </p>
+    <a href="#gallery">Explore Gallery</a> 
+  </section>
+
+  <!-- About Section -->
+  <section id="about-me" class="about-me">
+    <h2>About Me</h2>
+    <p>
+      Hi, I'm Raizah, a passionate web designer and developer and i love turning ideas into visually engaging and enteractive web
+    </p>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery">
+    <h2 class="gallery-title">Image Gallery</h2>
+    <div class="gallery">
+      <img src="Image 1.jpg" alt="Image 1">
+      <img src="Image 2.jpg" alt="Image 2">
+      <img src="Image 3.jpg" alt="Image 3">
+      <img src="Image 4.jpg" alt="Image 4">
+      <img src="Image 5.jpg" alt="Image 5">
+      <img src="Image 6.jpg" alt="Image 6">
+      <img src="Image 7.jpg" alt="Image 7">
+      <img src="Image 8.jpg" alt="Image 8">
+      <img src="Image 9.jpg" alt="Image 9">
+     
+    </div>
+  </section>
+
+</body>
+</html>
